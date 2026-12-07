@@ -1,2 +1,0 @@
-# UASLITEK
-Website tallybook
